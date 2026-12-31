@@ -9,3 +9,4 @@ local.properties
 build/
 *.pt
 *.onnx.data
+!apk/photo-groups.apk
