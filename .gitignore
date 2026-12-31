@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.apk
+*.zip
+*.jks
+keystore.properties
+local.properties
+.gradle/
+build/
+*.pt
+*.onnx.data

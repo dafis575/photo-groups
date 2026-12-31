@@ -1,0 +1,90 @@
+# ομάδα | λεπτομέρεια | αγγλικές περιγραφές, χωρισμένες με ;
+people|Σέλφι|a selfie;a mirror selfie;a group selfie
+people|Πορτρέτα|a portrait of a person;a close-up of a person's face;a man posing;a woman posing
+people|Παρέες|a group of friends posing together;a family photo;a group of people
+people|Παιδιά|a photo of a child;kids playing
+people|Μωρά|a photo of a baby;a newborn baby
+people|Γάμοι και βαφτίσια|a wedding;a bride and groom;a baptism ceremony in a church
+people|Γιορτές και πάρτι|a birthday party;people celebrating at a party;people dancing in a night club
+people|Πλήθος και εκδηλώσεις|a crowd of people;a parade;a conference with an audience
+people|Άνθρωποι στην καθημερινότητα|a person standing outdoors;people sitting and talking;a person working
+dogs|Σκύλοι|a photo of a dog;a puppy;a dog lying on the floor;a dog running on grass
+cats|Γάτες|a photo of a cat;a kitten;a cat sleeping
+birds|Πουλιά|a photo of a bird;a bird on a branch;a duck on water;a seagull;a parrot;an owl;an eagle
+animals|Άλογα|a photo of a horse
+animals|Ζώα φάρμας|a cow;a sheep;a goat;a pig;chickens on a farm
+animals|Άγρια ζώα|an elephant;a lion;a tiger;a bear;a giraffe;a zebra;a monkey;a deer;a fox;a squirrel
+animals|Ψάρια και θαλάσσια ζωή|a fish;an aquarium;a jellyfish;a coral reef with fish;a dolphin;a crab
+animals|Πεταλούδες και έντομα|a butterfly;an insect;a bee on a flower;a macro photo of a beetle;a spider
+animals|Ερπετά και αμφίβια|a snake;a lizard;a turtle;a frog
+animals|Μικρά κατοικίδια|a rabbit;a hamster
+food|Πίτσα και ζυμαρικά|a pizza;a plate of pasta
+food|Κρέας και ψητά|grilled meat;a steak on a plate;a burger with fries
+food|Σαλάτες και λαχανικά|a salad;fresh vegetables
+food|Θαλασσινά|a plate of seafood;sushi
+food|Γλυκά|a cake;a dessert;cookies;ice cream;a birthday cake;chocolate
+food|Φρούτα|fresh fruit;a bowl of fruit
+food|Καφές|a cup of coffee;a cappuccino with latte art
+food|Ποτά|a glass of wine;a cocktail;a bottle of beer;a soft drink
+food|Ψωμί και πρωινό|bread;a breakfast with eggs;pastries in a bakery
+food|Πιάτα φαγητού|a plate of food;a bowl of soup;a dinner table full of food;a home cooked meal
+nature|Παραλία|a beach;a sandy beach with people
+nature|Θάλασσα|the sea;ocean waves;a rocky coastline
+nature|Ηλιοβασίλεμα|a sunset;a sunrise over the horizon;an orange sky at dusk
+nature|Βουνό|a mountain landscape;a view from a mountain top;a hiking trail
+nature|Δάσος και δέντρα|a forest;trees in a park;an autumn forest;a tree
+nature|Λίμνες και ποτάμια|a lake;a river
+nature|Καταρράκτες|a waterfall
+nature|Χιόνι|a snowy landscape;a snow covered street
+nature|Ουρανός και σύννεφα|the sky with clouds;a rainbow in the sky;lightning in the sky
+nature|Νύχτα και αστέρια|the moon in the night sky;the milky way and stars
+nature|Χωράφια και εξοχή|a green field;a countryside landscape;a meadow
+plants|Λουλούδια|a flower;a bouquet of flowers;a close-up of a rose;a garden full of flowers
+plants|Φυτά και γλάστρες|a potted plant;a houseplant;green leaves of a plant;a cactus
+plants|Μανιτάρια|a mushroom growing in the ground
+city|Δρόμοι και πόλη|a city street;a busy street with shops;an old town alley
+city|Νυχτερινή πόλη|a city at night with lights;fireworks over a city
+city|Ουρανοξύστες|a skyscraper;a city skyline
+city|Εκκλησίες και μοναστήρια|a church;the inside of a church;a monastery;an orthodox church
+city|Μνημεία και αρχαία|ancient ruins;a statue;a castle;a monument;an ancient greek temple
+city|Κτίρια και σπίτια|a building;the facade of a house;modern architecture
+city|Γέφυρες|a bridge
+city|Μουσεία και τέχνη|a painting;an exhibit in a museum;graffiti on a wall;a sculpture
+vehicles|Αυτοκίνητα|a photo of a car;a parked car;a classic car;a car interior
+vehicles|Μοτοσικλέτες|a motorcycle;a scooter
+vehicles|Ποδήλατα|a bicycle
+vehicles|Αεροπλάνα|an airplane;the view from an airplane window;an airport
+vehicles|Πλοία και σκάφη|a boat;a ship at sea;a harbor with boats;a sailboat
+vehicles|Τρένα και λεωφορεία|a train;a bus;a train station
+vehicles|Φορτηγά και μηχανήματα|a truck;a tractor;an excavator;a military vehicle
+home|Κρεβατοκάμαρα|a bedroom;a bed in a hotel room
+home|Κουζίνα|a kitchen;kitchen appliances
+home|Σαλόνι|a living room with a sofa;an empty room
+home|Μπάνιο|a bathroom;a toilet;a sink
+home|Έπιπλα και διακόσμηση|a piece of furniture;a wooden table;a chair;a lamp;home decoration
+home|Χριστούγεννα|a christmas tree;christmas decorations
+home|Εργαλεία και επισκευές|tools on a workbench;a repair in progress;electrical wiring;pipes and plumbing
+home|Παιχνίδια|toys;a teddy bear;lego bricks;a doll
+tech|Υπολογιστές|a laptop;a computer keyboard;a desktop computer with a monitor
+tech|Κινητά|a mobile phone;a hand holding a smartphone
+tech|Ηλεκτρονικά|a camera;an electronic circuit board;headphones;a television;a watch
+sport|Ποδόσφαιρο|a soccer match;people playing football;a stadium
+sport|Μπάσκετ και βόλεϊ|a basketball game;a volleyball game
+sport|Κολύμβηση και θαλάσσια σπορ|a person swimming in a pool;a surfer riding a wave;a scuba diver
+sport|Σκι|a person skiing;a snowboarder
+sport|Γυμναστική και τρέξιμο|people running a marathon;a gym with weights;a person doing yoga;gymnastics
+sport|Άλλα αθλήματα|a tennis player;a martial arts fight;a baseball game;a race car on a track;a cyclist in a race
+music|Συναυλίες|a concert;a band performing on stage;a singer with a microphone
+music|Μουσικά όργανα|a guitar;a piano;a drum kit;a violin;a musical instrument
+clothes|Ρούχα|a dress;clothes on a hanger;a t-shirt;a fashion outfit
+clothes|Παπούτσια|a pair of shoes;sneakers
+clothes|Τσάντες και αξεσουάρ|a handbag;jewelry;sunglasses;a wrist watch
+docs|Κείμενα και έγγραφα|a scanned document;a page of printed text;a letter;a form
+docs|Χειρόγραφα|handwritten notes;handwriting on paper
+docs|Αποδείξεις και λογαριασμοί|a receipt;an invoice
+docs|Βιβλία και περιοδικά|a book cover;an open book;a page of a magazine
+docs|Πινακίδες και αφίσες|a sign with text;a poster;a menu of a restaurant;a whiteboard
+docs|Διαγράμματα και χάρτες|a map;a chart;a diagram
+screens|Στιγμιότυπα οθόνης|a screenshot of a phone;a screenshot of a website;a screenshot of a chat conversation;a screenshot of a computer program
+screens|Βιντεοπαιχνίδια|a screenshot of a video game
+screens|Σκίτσα και memes|a cartoon;a meme with text;a logo;a digital illustration;a drawing

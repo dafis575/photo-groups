@@ -1,0 +1,4 @@
+@font-face{font-family:Commissioner;src:url(/extra/font.ttf);font-weight:100 900}
+/* Παλιότερα WebView δεν ξέρουν το light-dark(). */
+:root{--bg:#fff;--ink:#1b1811;--soft:#645d4c;--line:#ddd6c4;--card:#f6f1e2;--red:#c8210f}
+@media(prefers-color-scheme:dark){:root{--bg:#211d14;--ink:#f8f3e4;--soft:#beb59e;--line:#4a4333;--card:#302a1d;--red:#ff8674}}
